@@ -3,3 +3,6 @@ Burhan's findings point to the fact that basic named entity recognition systems 
 ![](https://github.com/bcetin/Cmpe492-ERAE/blob/main/Whiteboard%5B3%5D-01.png)
 
 https://www.bbc.co.uk/ontologies/storyline
+
+Next Steps:
+Ontologies?
