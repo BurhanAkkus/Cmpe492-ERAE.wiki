@@ -1,0 +1,1 @@
+We went over the pastor story for findings.
