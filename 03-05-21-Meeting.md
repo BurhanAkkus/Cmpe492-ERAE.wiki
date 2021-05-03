@@ -1,3 +1,4 @@
 * Should we extract information from quotes?
 * Burak should create desired outputs forthe first two stories.
 * Synonym control? (granny/grandma/grandmoter)
+* The tool we are using (like corenlp) might fail at taskes but we can remedy some problems with preprocessing the text.
