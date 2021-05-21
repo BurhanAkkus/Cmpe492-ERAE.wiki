@@ -4,7 +4,7 @@ Participants: Burhan Can Akkuş
 Agenda:
 1- Show OPENIE relation resolution results and get feedback on how to improve this process.
 https://github.com/bcetin/Cmpe492-ERAE/issues/6
- 
+2- Go over Last time's coreference Resolution results using different stories. Discuss the quotation issue and quotes manager module.
  
 Discussion:
 Action items:
