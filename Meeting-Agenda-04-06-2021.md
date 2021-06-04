@@ -10,6 +10,6 @@ Agenda:\
 [Related Issue](https://github.com/bcetin/Cmpe492-ERAE/issues/10)\
 4- Talk about the ontology progress. Get feedback on how to proceed.\
  
-Discussion:
+Discussion:\
 Action items:
 -----
